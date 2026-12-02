@@ -9,7 +9,7 @@ const DESC =
   'Board-facing experience in commercial growth, technology investment, AI governance, customer data, capital allocation, and enterprise transformation.';
 const URL = 'https://zacharyleifer.com/board-executive-advisory/';
 const PUBLISHED = '2026-09-13';
-const MODIFIED = '2026-09-26';
+const MODIFIED = '2026-12-01';
 
 export const metadata: Metadata = {
   title: TITLE_TAG,
@@ -204,6 +204,14 @@ export default function BoardExecutiveAdvisoryPage() {
             <p>
               My board-facing experience comes from the executive side of the table: presenting investment
               priorities, supporting capital decisions and connecting operating plans to commercial outcomes.
+            </p>
+
+            <p>
+              Since November 2026, I have served on the Advisory Board of the Sundance Foundation, which funds
+              and supports programs focused on safety, social equity and economic mobility for underserved
+              communities, with an emphasis on survivors of domestic violence and people facing crisis. I advise
+              the Foundation on fundraising, marketing and communications, and on the responsible use of AI to
+              support its mission and expand its impact.
             </p>
 
             <p>

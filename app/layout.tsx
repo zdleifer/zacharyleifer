@@ -112,6 +112,16 @@ const personSchema = {
     },
     {
       "@type": "Role",
+      roleName: "Advisory Board Member",
+      description: "Advisory Board Member at the Sundance Foundation",
+      startDate: "2026-11",
+      hasOccupation: {
+        "@type": "Occupation",
+        name: "Advisory Board Member",
+      },
+    },
+    {
+      "@type": "Role",
       roleName: "Chief Marketing Officer",
       description: "Chief Marketing Officer at 1/ST Technology",
       startDate: "2020",
