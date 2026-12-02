@@ -83,26 +83,15 @@ export default function Hero() {
               <div className="absolute -bottom-3 -right-3 w-full h-full border border-[#3B5998]/25 rounded-sm" />
               <div className="absolute -bottom-6 -right-6 w-[95%] h-[95%] border border-[#475569]/15 rounded-sm" />
 
-              {/* Photo wrapper — vignette masks the cutout fringe */}
-              <div className="relative w-[300px] md:w-[400px] lg:w-[420px]" style={{ maxHeight: '560px' }}>
+              {/* Photo wrapper */}
+              <div className="relative w-[300px] md:w-[400px] lg:w-[420px] rounded-sm overflow-hidden" style={{ maxHeight: '560px' }}>
                 <img
                   src="/images/headshot.webp"
-                  width={677}
-                  height={819}
+                  width={840}
+                  height={1050}
                   alt="Zachary Leifer, Commercial Growth & Transformation Executive, Las Vegas"
                   className="w-full object-cover object-top block"
                   style={{ maxHeight: '560px' }}
-                />
-                {/* Dark vignette overlay — fades fringe into background */}
-                <div
-                  className="absolute inset-0 pointer-events-none"
-                  style={{
-                    background: [
-                      'linear-gradient(to bottom, rgba(7,11,20,0.92) 0%, rgba(7,11,20,0.2) 12%, rgba(7,11,20,0) 25%)',
-                      'linear-gradient(to right, rgba(7,11,20,0.5) 0%, rgba(7,11,20,0) 12%)',
-                      'linear-gradient(to left, rgba(7,11,20,0.5) 0%, rgba(7,11,20,0) 12%)',
-                    ].join(', '),
-                  }}
                 />
               </div>
             </div>
