@@ -38,7 +38,7 @@ const webPageSchema = {
   isPartOf: { '@id': 'https://zacharyleifer.com/#website' },
   description:
     'Zachary Leifer speaks on AI strategy, AI investment governance, customer data, commercial growth and digital transformation. Keynotes, executive panels and board sessions from Las Vegas, Nevada.',
-  dateModified: '2026-09-26',
+  dateModified: '2026-12-01',
   mainEntity: {
     '@id': 'https://zacharyleifer.com/#zachary-leifer',
     '@type': 'Person',
@@ -134,6 +134,9 @@ function linkifyDomain(text: string, domainPath: string, href: string) {
 
 // Newest first. The HBS row is a participant presentation, not an invited engagement.
 const appearances = [
+  { event: 'UNLV Lee Business School, Department of Marketing and International Business', topic: 'Creating Enterprise Value with AI', year: '2026' },
+  { event: 'Harvard Club of Nevada, Learn from Our Locals Speaker Series', topic: 'Creating Value with AI', year: '2026' },
+  { event: 'DigiMarCon World 2026, Las Vegas', topic: 'Panel moderator: Digital Marketing Trends That Matter: Expert Insights for Gaining a Competitive Edge', year: '2026' },
   { event: 'Harvard Business School Advanced Management Program', topic: 'Leadership Impact Project presentation to the AMP cohort', year: '2026' },
   { event: 'NC Labs Podcast', topic: 'Awesome in Action', year: '2021', href: 'https://open.spotify.com/episode/4xHYHVFm9V7GcMO1Si4sl7' },
   { event: 'World Tote Association', topic: 'Digital Transformation in the Age of the Customer', year: '2020' },
